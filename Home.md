@@ -1,6 +1,6 @@
 # Welcome to the MarASM wiki!
 
-**Marasm ** is a little clone of **MACRO-11** assemlber for PDP-11.
+**Marasm** is a little clone of **MACRO-11** assemlber for PDP-11.
 Yet it has the same amount of adressing techniques, now it does not support MACRO.
 
 ## TODO:
